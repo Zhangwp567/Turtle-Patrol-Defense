@@ -1,0 +1,10 @@
+setup.py
+patrol_interfaces/__init__.py
+patrol_interfaces.egg-info/PKG-INFO
+patrol_interfaces.egg-info/SOURCES.txt
+patrol_interfaces.egg-info/dependency_links.txt
+patrol_interfaces.egg-info/top_level.txt
+patrol_interfaces/srv/__init__.py
+patrol_interfaces/srv/_enemy.py
+patrol_interfaces/srv/_enemy_dead.py
+patrol_interfaces/srv/_patrol.py

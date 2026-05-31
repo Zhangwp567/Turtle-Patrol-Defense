@@ -1,0 +1,194 @@
+[0.085s] Invoking command in '/home/sicko/Desktop/project06/build/patrol_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sicko/Desktop/project06/build/patrol_interfaces -- -j8 -l8
+[0.661s] [35m[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_generator_c[0m
+[0.693s] [  2%] Built target patrol_interfaces__cpp
+[0.709s] [  5%] Built target patrol_interfaces__rs
+[0.741s] [ 15%] Built target patrol_interfaces__rosidl_generator_c
+[0.795s] [ 15%] Built target ament_cmake_python_copy_patrol_interfaces
+[0.799s] [35m[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_introspection_cpp[0m
+[0.830s] [35m[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_fastrtps_cpp[0m
+[0.838s] [35m[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_cpp[0m
+[0.850s] [35m[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_c[0m
+[0.856s] [35m[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_fastrtps_c[0m
+[0.878s] [35m[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_introspection_c[0m
+[0.904s] [ 25%] Built target patrol_interfaces__rosidl_typesupport_introspection_cpp
+[0.927s] [ 35%] Built target patrol_interfaces__rosidl_typesupport_cpp
+[0.949s] [ 45%] Built target patrol_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.950s] [ 55%] Built target patrol_interfaces__rosidl_typesupport_c
+[0.950s] [ 65%] Built target patrol_interfaces__rosidl_typesupport_fastrtps_c
+[0.970s] [ 75%] Built target patrol_interfaces__rosidl_typesupport_introspection_c
+[1.106s] [ 75%] Built target patrol_interfaces
+[1.279s] [ 77%] Built target patrol_interfaces__py
+[1.372s] [35m[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_generator_py[0m
+[1.453s] [ 85%] Built target patrol_interfaces__rosidl_generator_py
+[1.541s] [35m[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_introspection_c__pyext[0m
+[1.542s] [35m[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_fastrtps_c__pyext[0m
+[1.550s] [35m[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_c__pyext[0m
+[1.615s] [ 90%] Built target patrol_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[1.626s] [ 95%] Built target patrol_interfaces__rosidl_typesupport_c__pyext
+[1.632s] [100%] Built target patrol_interfaces__rosidl_typesupport_introspection_c__pyext
+[1.887s] running egg_info
+[1.890s] writing patrol_interfaces.egg-info/PKG-INFO
+[1.891s] writing dependency_links to patrol_interfaces.egg-info/dependency_links.txt
+[1.893s] writing top-level names to patrol_interfaces.egg-info/top_level.txt
+[1.907s] reading manifest file 'patrol_interfaces.egg-info/SOURCES.txt'
+[1.911s] writing manifest file 'patrol_interfaces.egg-info/SOURCES.txt'
+[2.020s] [100%] Built target ament_cmake_python_build_patrol_interfaces_egg
+[2.078s] Invoked command in '/home/sicko/Desktop/project06/build/patrol_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sicko/Desktop/project06/build/patrol_interfaces -- -j8 -l8
+[2.145s] Invoking command in '/home/sicko/Desktop/project06/build/patrol_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sicko/Desktop/project06/build/patrol_interfaces
+[2.210s] -- Install configuration: ""
+[2.217s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/ament_index/resource_index/rosidl_interfaces/patrol_interfaces
+[2.217s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces
+[2.218s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv
+[2.218s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/patrol.h
+[2.218s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/enemy.h
+[2.218s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail
+[2.219s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__struct.h
+[2.219s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__struct.h
+[2.220s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__functions.h
+[2.220s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__functions.c
+[2.220s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__type_support.h
+[2.220s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__type_support.h
+[2.221s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__functions.c
+[2.221s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__functions.h
+[2.221s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg
+[2.222s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg/rosidl_generator_c__visibility_control.h
+[2.222s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/library_path.sh
+[2.222s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/library_path.dsv
+[2.230s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_generator_c.so
+[2.230s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces
+[2.231s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv
+[2.231s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail
+[2.231s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__rosidl_typesupport_fastrtps_c.h
+[2.231s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__rosidl_typesupport_fastrtps_c.h
+[2.232s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg
+[2.232s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.237s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_fastrtps_c.so
+[2.238s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces
+[2.238s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv
+[2.239s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/patrol.hpp
+[2.239s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail
+[2.240s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__builder.hpp
+[2.241s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__type_support.hpp
+[2.242s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__struct.hpp
+[2.242s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__type_support.hpp
+[2.243s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__struct.hpp
+[2.243s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__builder.hpp
+[2.243s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__traits.hpp
+[2.243s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__traits.hpp
+[2.243s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/enemy.hpp
+[2.244s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg
+[2.244s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.245s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces
+[2.245s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv
+[2.245s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail
+[2.246s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__rosidl_typesupport_fastrtps_cpp.hpp
+[2.246s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/dds_fastrtps
+[2.247s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__rosidl_typesupport_fastrtps_cpp.hpp
+[2.247s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg
+[2.247s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.249s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[2.250s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces
+[2.250s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv
+[2.251s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail
+[2.252s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__type_support.c
+[2.253s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__rosidl_typesupport_introspection_c.h
+[2.254s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__rosidl_typesupport_introspection_c.h
+[2.255s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__type_support.c
+[2.255s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg
+[2.255s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.258s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_introspection_c.so
+[2.265s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_c.so
+[2.267s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces
+[2.268s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv
+[2.269s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail
+[2.269s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__rosidl_typesupport_introspection_cpp.hpp
+[2.269s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__type_support.cpp
+[2.270s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__type_support.cpp
+[2.274s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__rosidl_typesupport_introspection_cpp.hpp
+[2.274s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_introspection_cpp.so
+[2.280s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_cpp.so
+[2.283s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/pythonpath.sh
+[2.284s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/pythonpath.dsv
+[2.289s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces-0.0.0-py3.10.egg-info
+[2.290s] -- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[2.291s] -- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[2.291s] -- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[2.291s] -- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[2.291s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces
+[2.292s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/_patrol_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[2.293s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv
+[2.294s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/_enemy.py
+[2.294s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/_patrol_s.c
+[2.294s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/_enemy_s.c
+[2.295s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/__init__.py
+[2.295s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/_patrol.py
+[2.295s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.296s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/libpatrol_interfaces__rosidl_generator_py.so
+[2.296s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.296s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.296s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/_patrol_interfaces_s.ep.rosidl_typesupport_c.c
+[2.297s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/__init__.py
+[2.297s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/_patrol_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.462s] Listing '/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces'...
+[2.462s] Listing '/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv'...
+[2.482s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.486s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.495s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.499s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_generator_py.so
+[2.502s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/ament_index/resource_index/rust_packages/patrol_interfaces
+[2.504s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust
+[2.504s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/Cargo.toml
+[2.504s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/src
+[2.508s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/src/lib.rs
+[2.509s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/src/srv
+[2.510s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/src/srv/rmw.rs
+[2.510s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/src/srv.rs
+[2.510s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/build.rs
+[2.511s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Patrol.idl
+[2.511s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Enemy.idl
+[2.512s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Patrol.srv
+[2.512s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Patrol_Request.msg
+[2.512s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Patrol_Response.msg
+[2.512s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Enemy.srv
+[2.512s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Enemy_Request.msg
+[2.515s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Enemy_Response.msg
+[2.516s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/ament_index/resource_index/package_run_dependencies/patrol_interfaces
+[2.516s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/ament_index/resource_index/parent_prefix_path/patrol_interfaces
+[2.516s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/ament_prefix_path.sh
+[2.517s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/ament_prefix_path.dsv
+[2.517s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/path.sh
+[2.517s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/path.dsv
+[2.518s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/local_setup.bash
+[2.518s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/local_setup.sh
+[2.518s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/local_setup.zsh
+[2.518s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/local_setup.dsv
+[2.518s] -- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/package.dsv
+[2.522s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/ament_index/resource_index/packages/patrol_interfaces
+[2.525s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_generator_cExport.cmake
+[2.526s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_generator_cExport-noconfig.cmake
+[2.528s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[2.529s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.532s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_generator_cppExport.cmake
+[2.534s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.535s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.537s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[2.538s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.541s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_cExport.cmake
+[2.543s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[2.546s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[2.546s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.549s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_cppExport.cmake
+[2.549s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[2.552s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_generator_pyExport.cmake
+[2.553s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[2.555s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/rosidl_cmake-extras.cmake
+[2.556s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.557s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.558s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[2.559s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[2.559s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.560s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.561s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfacesConfig.cmake
+[2.561s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfacesConfig-version.cmake
+[2.562s] -- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/package.xml
+[2.574s] Invoked command in '/home/sicko/Desktop/project06/build/patrol_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sicko/Desktop/project06/build/patrol_interfaces

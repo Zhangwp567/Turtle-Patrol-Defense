@@ -1,0 +1,21 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/enemy__type_support.c.o"
+  "CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/enemy__type_support.c.o.d"
+  "CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/enemy_dead__type_support.c.o"
+  "CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/enemy_dead__type_support.c.o.d"
+  "CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/patrol__type_support.c.o"
+  "CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/patrol__type_support.c.o.d"
+  "libpatrol_interfaces__rosidl_typesupport_introspection_c.pdb"
+  "libpatrol_interfaces__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/enemy__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/enemy__type_support.c"
+  "rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/enemy_dead__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/enemy_dead__type_support.c"
+  "rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/patrol__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/patrol__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

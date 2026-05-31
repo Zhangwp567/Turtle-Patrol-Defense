@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "patrol_interfaces__py",
+		"source" : "/home/sicko/Desktop/project06/build/patrol_interfaces/patrol_interfaces__py"
+	}
+}

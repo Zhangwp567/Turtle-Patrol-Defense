@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from patrol_interfaces/srv/EnemyDead.srv
+// generated code does not contain a copyright notice
+
+
+module patrol_interfaces {
+  module srv {
+    struct EnemyDead_Request {
+      boolean dead;
+    };
+    struct EnemyDead_Response {
+      boolean success;
+    };
+  };
+};

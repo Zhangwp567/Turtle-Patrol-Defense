@@ -1,0 +1,1168 @@
+[0.000000] (-) TimerEvent: {}
+[0.004468] (patrol_interfaces) JobQueued: {'identifier': 'patrol_interfaces', 'dependencies': OrderedDict()}
+[0.005714] (demo_cpp_service) JobQueued: {'identifier': 'demo_cpp_service', 'dependencies': OrderedDict([('patrol_interfaces', '/home/sicko/Desktop/project06/install/patrol_interfaces')])}
+[0.006217] (patrol_interfaces) JobStarted: {'identifier': 'patrol_interfaces'}
+[0.067512] (patrol_interfaces) JobProgress: {'identifier': 'patrol_interfaces', 'progress': 'cmake'}
+[0.072585] (patrol_interfaces) JobProgress: {'identifier': 'patrol_interfaces', 'progress': 'build'}
+[0.077881] (patrol_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/sicko/Desktop/project06/build/patrol_interfaces', '--', '-j8', '-l8'], 'cwd': '/home/sicko/Desktop/project06/build/patrol_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'sicko'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/sicko/Desktop/project06/install/patrol_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/sicko'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home'), ('TERM_PROGRAM_VERSION', '1.121.0'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1327'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/sicko/Desktop/project06/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'sicko'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sicko'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/sicko/anaconda3/condabin:/opt/ros/humble/bin:/home/sicko/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/sicko/.local/bin:/home/sicko/.local/bin'), ('SESSION_MANAGER', 'local/sicko-virtual-machine:@/tmp/.ICE-unix/1302,unix/sicko-virtual-machine:/tmp/.ICE-unix/1302'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/2afbe684_3eee_4084_a734_d1e566bae363'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.CKXQP3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-482e5c4997.sock'), ('GNOME_TERMINAL_SERVICE', ':1.114'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/sicko/Desktop/project06/install/demo_cpp_service:/home/sicko/Desktop/project06/install/patrol_interfaces:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sicko/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/sicko/Desktop/project06/build/patrol_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/sicko/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/sicko/Desktop/project06/install/demo_cpp_service:/home/sicko/Desktop/project06/install/patrol_interfaces:/opt/ros/humble')]), 'shell': False}
+[0.098300] (-) TimerEvent: {}
+[0.199619] (-) TimerEvent: {}
+[0.275205] (patrol_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.300367] (-) TimerEvent: {}
+[0.402786] (-) TimerEvent: {}
+[0.504195] (-) TimerEvent: {}
+[0.605573] (-) TimerEvent: {}
+[0.707200] (-) TimerEvent: {}
+[0.808752] (-) TimerEvent: {}
+[0.910669] (-) TimerEvent: {}
+[1.013569] (-) TimerEvent: {}
+[1.073146] (patrol_interfaces) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.113866] (-) TimerEvent: {}
+[1.215132] (-) TimerEvent: {}
+[1.294550] (patrol_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.315182] (patrol_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.315824] (-) TimerEvent: {}
+[1.363749] (patrol_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.416160] (-) TimerEvent: {}
+[1.445974] (patrol_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.516479] (-) TimerEvent: {}
+[1.524257] (patrol_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.616985] (-) TimerEvent: {}
+[1.718093] (-) TimerEvent: {}
+[1.819453] (-) TimerEvent: {}
+[1.876700] (patrol_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.919744] (-) TimerEvent: {}
+[2.022569] (-) TimerEvent: {}
+[2.123518] (-) TimerEvent: {}
+[2.224799] (-) TimerEvent: {}
+[2.326280] (-) TimerEvent: {}
+[2.430307] (-) TimerEvent: {}
+[2.532355] (-) TimerEvent: {}
+[2.633519] (-) TimerEvent: {}
+[2.734697] (-) TimerEvent: {}
+[2.836657] (-) TimerEvent: {}
+[2.939170] (-) TimerEvent: {}
+[3.040099] (-) TimerEvent: {}
+[3.141205] (-) TimerEvent: {}
+[3.242264] (-) TimerEvent: {}
+[3.344172] (-) TimerEvent: {}
+[3.439343] (patrol_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[3.444571] (-) TimerEvent: {}
+[3.546866] (-) TimerEvent: {}
+[3.648377] (-) TimerEvent: {}
+[3.749367] (-) TimerEvent: {}
+[3.851056] (-) TimerEvent: {}
+[3.952129] (-) TimerEvent: {}
+[4.053182] (-) TimerEvent: {}
+[4.155095] (-) TimerEvent: {}
+[4.255862] (-) TimerEvent: {}
+[4.357469] (-) TimerEvent: {}
+[4.459465] (-) TimerEvent: {}
+[4.560535] (-) TimerEvent: {}
+[4.661614] (-) TimerEvent: {}
+[4.762724] (-) TimerEvent: {}
+[4.864166] (-) TimerEvent: {}
+[4.968015] (-) TimerEvent: {}
+[5.069794] (-) TimerEvent: {}
+[5.171121] (-) TimerEvent: {}
+[5.272074] (-) TimerEvent: {}
+[5.373303] (-) TimerEvent: {}
+[5.474374] (-) TimerEvent: {}
+[5.575443] (-) TimerEvent: {}
+[5.678610] (-) TimerEvent: {}
+[5.778528] (patrol_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.779296] (-) TimerEvent: {}
+[5.881070] (-) TimerEvent: {}
+[5.982134] (-) TimerEvent: {}
+[6.083166] (-) TimerEvent: {}
+[6.184133] (-) TimerEvent: {}
+[6.286177] (-) TimerEvent: {}
+[6.388562] (-) TimerEvent: {}
+[6.489884] (-) TimerEvent: {}
+[6.591487] (-) TimerEvent: {}
+[6.655231] (patrol_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.692050] (-) TimerEvent: {}
+[6.780178] (patrol_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[6.792236] (-) TimerEvent: {}
+[6.893146] (-) TimerEvent: {}
+[6.902370] (patrol_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[6.902895] (patrol_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[6.903267] (patrol_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[6.994357] (-) TimerEvent: {}
+[7.095864] (-) TimerEvent: {}
+[7.197125] (-) TimerEvent: {}
+[7.298462] (-) TimerEvent: {}
+[7.399545] (-) TimerEvent: {}
+[7.500780] (-) TimerEvent: {}
+[7.583424] (patrol_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[7.601150] (-) TimerEvent: {}
+[7.702039] (-) TimerEvent: {}
+[7.724366] (patrol_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[7.734134] (patrol_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[7.761502] (patrol_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[7.802821] (-) TimerEvent: {}
+[7.904161] (-) TimerEvent: {}
+[8.005547] (-) TimerEvent: {}
+[8.077222] (patrol_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[8.106087] (-) TimerEvent: {}
+[8.150169] (patrol_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/sicko/Desktop/project06/build/patrol_interfaces\n'}
+[8.207349] (-) TimerEvent: {}
+[8.308263] (-) TimerEvent: {}
+[8.313886] (patrol_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[8.383845] (patrol_interfaces) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[8.396374] (patrol_interfaces) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[8.408620] (-) TimerEvent: {}
+[8.470109] (patrol_interfaces) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_copy_patrol_interfaces\n'}
+[8.509986] (-) TimerEvent: {}
+[8.611067] (-) TimerEvent: {}
+[8.714281] (-) TimerEvent: {}
+[8.815899] (-) TimerEvent: {}
+[8.918517] (-) TimerEvent: {}
+[9.019508] (-) TimerEvent: {}
+[9.121043] (-) TimerEvent: {}
+[9.221861] (-) TimerEvent: {}
+[9.323139] (-) TimerEvent: {}
+[9.424557] (-) TimerEvent: {}
+[9.526083] (-) TimerEvent: {}
+[9.588205] (patrol_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[9.592728] (patrol_interfaces) StdoutLine: {'line': b'writing patrol_interfaces.egg-info/PKG-INFO\n'}
+[9.593598] (patrol_interfaces) StdoutLine: {'line': b'writing dependency_links to patrol_interfaces.egg-info/dependency_links.txt\n'}
+[9.595088] (patrol_interfaces) StdoutLine: {'line': b'writing top-level names to patrol_interfaces.egg-info/top_level.txt\n'}
+[9.610094] (patrol_interfaces) StdoutLine: {'line': b"reading manifest file 'patrol_interfaces.egg-info/SOURCES.txt'\n"}
+[9.611439] (patrol_interfaces) StdoutLine: {'line': b"writing manifest file 'patrol_interfaces.egg-info/SOURCES.txt'\n"}
+[9.626844] (-) TimerEvent: {}
+[9.730423] (patrol_interfaces) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_build_patrol_interfaces_egg\n'}
+[9.731436] (-) TimerEvent: {}
+[9.731781] (patrol_interfaces) StdoutLine: {'line': b'[  6%] Built target patrol_interfaces__rs\n'}
+[9.832275] (-) TimerEvent: {}
+[9.934731] (-) TimerEvent: {}
+[10.037085] (-) TimerEvent: {}
+[10.140086] (-) TimerEvent: {}
+[10.241432] (-) TimerEvent: {}
+[10.312717] (patrol_interfaces) StdoutLine: {'line': b'[  6%] Built target patrol_interfaces__cpp\n'}
+[10.344374] (-) TimerEvent: {}
+[10.393211] (patrol_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_generator_c\x1b[0m\n'}
+[10.394246] (patrol_interfaces) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[10.401519] (patrol_interfaces) StdoutLine: {'line': b'[ 10%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[10.404876] (patrol_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[10.445175] (-) TimerEvent: {}
+[10.459453] (patrol_interfaces) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/patrol_interfaces__rosidl_generator_c.dir/rosidl_generator_c/patrol_interfaces/srv/detail/enemy__functions.c.o\x1b[0m\n'}
+[10.463441] (patrol_interfaces) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/patrol_interfaces__rosidl_generator_c.dir/rosidl_generator_c/patrol_interfaces/srv/detail/enemy_dead__functions.c.o\x1b[0m\n'}
+[10.475571] (patrol_interfaces) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/patrol_interfaces__rosidl_generator_c.dir/rosidl_generator_c/patrol_interfaces/srv/detail/patrol__functions.c.o\x1b[0m\n'}
+[10.546787] (-) TimerEvent: {}
+[10.648843] (-) TimerEvent: {}
+[10.750768] (-) TimerEvent: {}
+[10.852282] (-) TimerEvent: {}
+[10.953266] (-) TimerEvent: {}
+[11.049646] (patrol_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library libpatrol_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[11.055138] (-) TimerEvent: {}
+[11.158303] (-) TimerEvent: {}
+[11.261093] (-) TimerEvent: {}
+[11.292113] (patrol_interfaces) StdoutLine: {'line': b'[ 20%] Built target patrol_interfaces__rosidl_generator_c\n'}
+[11.362289] (-) TimerEvent: {}
+[11.370449] (patrol_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[11.374283] (patrol_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[11.382160] (patrol_interfaces) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[11.462660] (-) TimerEvent: {}
+[11.563567] (-) TimerEvent: {}
+[11.664384] (-) TimerEvent: {}
+[11.766053] (-) TimerEvent: {}
+[11.771251] (patrol_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_cpp\x1b[0m\n'}
+[11.868070] (-) TimerEvent: {}
+[11.870186] (patrol_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/patrol_interfaces/srv/patrol__type_support.cpp.o\x1b[0m\n'}
+[11.878996] (patrol_interfaces) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/patrol_interfaces/srv/enemy_dead__type_support.cpp.o\x1b[0m\n'}
+[11.915561] (patrol_interfaces) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/patrol_interfaces/srv/enemy__type_support.cpp.o\x1b[0m\n'}
+[11.968452] (-) TimerEvent: {}
+[12.072062] (-) TimerEvent: {}
+[12.173106] (-) TimerEvent: {}
+[12.274863] (-) TimerEvent: {}
+[12.379091] (-) TimerEvent: {}
+[12.432713] (patrol_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[12.481179] (-) TimerEvent: {}
+[12.581973] (-) TimerEvent: {}
+[12.594765] (patrol_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[12.636143] (patrol_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/patrol_interfaces/srv/detail/dds_fastrtps/patrol__type_support.cpp.o\x1b[0m\n'}
+[12.682101] (-) TimerEvent: {}
+[12.736119] (patrol_interfaces) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/patrol_interfaces/srv/detail/patrol__type_support.cpp.o\x1b[0m\n'}
+[12.783751] (-) TimerEvent: {}
+[12.889287] (-) TimerEvent: {}
+[12.991248] (-) TimerEvent: {}
+[13.093280] (-) TimerEvent: {}
+[13.195313] (-) TimerEvent: {}
+[13.265734] (patrol_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_c\x1b[0m\n'}
+[13.295578] (-) TimerEvent: {}
+[13.389589] (patrol_interfaces) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/patrol_interfaces/srv/patrol__type_support.cpp.o\x1b[0m\n'}
+[13.395746] (-) TimerEvent: {}
+[13.498389] (-) TimerEvent: {}
+[13.571066] (patrol_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/patrol_interfaces/srv/detail/dds_fastrtps/enemy__type_support.cpp.o\x1b[0m\n'}
+[13.600226] (-) TimerEvent: {}
+[13.655303] (patrol_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/patrol_interfaces/srv/detail/enemy__type_support.cpp.o\x1b[0m\n'}
+[13.690136] (patrol_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/patrol_interfaces/srv/enemy__type_support.cpp.o\x1b[0m\n'}
+[13.700412] (-) TimerEvent: {}
+[13.715967] (patrol_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[13.732301] (patrol_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[13.792282] (patrol_interfaces) StdoutLine: {'line': b'[ 47%] \x1b[32m\x1b[1mLinking CXX shared library libpatrol_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[13.805958] (-) TimerEvent: {}
+[13.847124] (patrol_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/patrol_interfaces/srv/detail/patrol__type_support_c.cpp.o\x1b[0m\n'}
+[13.852033] (patrol_interfaces) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding C object CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/patrol__type_support.c.o\x1b[0m\n'}
+[13.909206] (-) TimerEvent: {}
+[13.923483] (patrol_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/patrol_interfaces/srv/enemy_dead__type_support.cpp.o\x1b[0m\n'}
+[14.009443] (-) TimerEvent: {}
+[14.111490] (-) TimerEvent: {}
+[14.114097] (patrol_interfaces) StdoutLine: {'line': b'[ 54%] Built target patrol_interfaces__rosidl_typesupport_cpp\n'}
+[14.136518] (patrol_interfaces) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding C object CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/enemy__type_support.c.o\x1b[0m\n'}
+[14.155057] (patrol_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX shared library libpatrol_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[14.159561] (patrol_interfaces) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/patrol_interfaces/srv/detail/enemy__type_support_c.cpp.o\x1b[0m\n'}
+[14.211702] (-) TimerEvent: {}
+[14.312600] (-) TimerEvent: {}
+[14.378536] (patrol_interfaces) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding C object CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/patrol_interfaces/srv/detail/enemy_dead__type_support.c.o\x1b[0m\n'}
+[14.413052] (-) TimerEvent: {}
+[14.518198] (-) TimerEvent: {}
+[14.528024] (patrol_interfaces) StdoutLine: {'line': b'[ 62%] Built target patrol_interfaces__rosidl_typesupport_c\n'}
+[14.590312] (patrol_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/patrol_interfaces/srv/detail/enemy_dead__type_support.cpp.o\x1b[0m\n'}
+[14.618504] (-) TimerEvent: {}
+[14.642858] (patrol_interfaces) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking C shared library libpatrol_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[14.718664] (-) TimerEvent: {}
+[14.820107] (-) TimerEvent: {}
+[14.922477] (-) TimerEvent: {}
+[14.972947] (patrol_interfaces) StdoutLine: {'line': b'[ 66%] Built target patrol_interfaces__rosidl_typesupport_introspection_c\n'}
+[15.021250] (patrol_interfaces) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/patrol_interfaces/srv/detail/enemy_dead__type_support_c.cpp.o\x1b[0m\n'}
+[15.025257] (-) TimerEvent: {}
+[15.040352] (patrol_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/patrol_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/patrol_interfaces/srv/detail/dds_fastrtps/enemy_dead__type_support.cpp.o\x1b[0m\n'}
+[15.126103] (-) TimerEvent: {}
+[15.230132] (-) TimerEvent: {}
+[15.331496] (-) TimerEvent: {}
+[15.435855] (-) TimerEvent: {}
+[15.537094] (-) TimerEvent: {}
+[15.638258] (-) TimerEvent: {}
+[15.743116] (-) TimerEvent: {}
+[15.844501] (-) TimerEvent: {}
+[15.945862] (-) TimerEvent: {}
+[16.047589] (-) TimerEvent: {}
+[16.151824] (-) TimerEvent: {}
+[16.253011] (-) TimerEvent: {}
+[16.354142] (-) TimerEvent: {}
+[16.457120] (-) TimerEvent: {}
+[16.558612] (-) TimerEvent: {}
+[16.660203] (-) TimerEvent: {}
+[16.688093] (patrol_interfaces) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared library libpatrol_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[16.760537] (-) TimerEvent: {}
+[16.862336] (-) TimerEvent: {}
+[16.954651] (patrol_interfaces) StdoutLine: {'line': b'[ 72%] Built target patrol_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[16.963185] (-) TimerEvent: {}
+[17.039886] (patrol_interfaces) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX shared library libpatrol_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[17.063399] (-) TimerEvent: {}
+[17.164424] (-) TimerEvent: {}
+[17.265656] (-) TimerEvent: {}
+[17.367770] (-) TimerEvent: {}
+[17.407896] (patrol_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library libpatrol_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[17.445168] (patrol_interfaces) StdoutLine: {'line': b'[ 77%] Built target patrol_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[17.468172] (-) TimerEvent: {}
+[17.569339] (-) TimerEvent: {}
+[17.670618] (-) TimerEvent: {}
+[17.772508] (-) TimerEvent: {}
+[17.829396] (patrol_interfaces) StdoutLine: {'line': b'[ 77%] Built target patrol_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[17.872854] (-) TimerEvent: {}
+[17.964235] (patrol_interfaces) StdoutLine: {'line': b'[ 77%] Built target patrol_interfaces\n'}
+[17.973183] (-) TimerEvent: {}
+[18.074641] (-) TimerEvent: {}
+[18.105457] (patrol_interfaces) StdoutLine: {'line': b'[ 79%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[18.174983] (-) TimerEvent: {}
+[18.276126] (-) TimerEvent: {}
+[18.377269] (-) TimerEvent: {}
+[18.479491] (-) TimerEvent: {}
+[18.580550] (-) TimerEvent: {}
+[18.681800] (-) TimerEvent: {}
+[18.783229] (-) TimerEvent: {}
+[18.884193] (-) TimerEvent: {}
+[18.988339] (-) TimerEvent: {}
+[19.089499] (-) TimerEvent: {}
+[19.190631] (-) TimerEvent: {}
+[19.291801] (-) TimerEvent: {}
+[19.393286] (-) TimerEvent: {}
+[19.494227] (-) TimerEvent: {}
+[19.596087] (-) TimerEvent: {}
+[19.697296] (-) TimerEvent: {}
+[19.798446] (-) TimerEvent: {}
+[19.899656] (-) TimerEvent: {}
+[20.000886] (-) TimerEvent: {}
+[20.102096] (-) TimerEvent: {}
+[20.203261] (-) TimerEvent: {}
+[20.305326] (-) TimerEvent: {}
+[20.406456] (-) TimerEvent: {}
+[20.507768] (-) TimerEvent: {}
+[20.609083] (-) TimerEvent: {}
+[20.710114] (-) TimerEvent: {}
+[20.811224] (-) TimerEvent: {}
+[20.913185] (-) TimerEvent: {}
+[21.007210] (patrol_interfaces) StdoutLine: {'line': b'[ 79%] Built target patrol_interfaces__py\n'}
+[21.014131] (-) TimerEvent: {}
+[21.079026] (patrol_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_generator_py\x1b[0m\n'}
+[21.116139] (-) TimerEvent: {}
+[21.165825] (patrol_interfaces) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/patrol_interfaces__rosidl_generator_py.dir/rosidl_generator_py/patrol_interfaces/srv/_enemy_s.c.o\x1b[0m\n'}
+[21.171333] (patrol_interfaces) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/patrol_interfaces__rosidl_generator_py.dir/rosidl_generator_py/patrol_interfaces/srv/_patrol_s.c.o\x1b[0m\n'}
+[21.176379] (patrol_interfaces) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/patrol_interfaces__rosidl_generator_py.dir/rosidl_generator_py/patrol_interfaces/srv/_enemy_dead_s.c.o\x1b[0m\n'}
+[21.216485] (-) TimerEvent: {}
+[21.317701] (-) TimerEvent: {}
+[21.419605] (-) TimerEvent: {}
+[21.520700] (-) TimerEvent: {}
+[21.622208] (-) TimerEvent: {}
+[21.723530] (-) TimerEvent: {}
+[21.825258] (-) TimerEvent: {}
+[21.926506] (-) TimerEvent: {}
+[21.934200] (patrol_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/patrol_interfaces/libpatrol_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[22.030104] (-) TimerEvent: {}
+[22.131395] (-) TimerEvent: {}
+[22.178626] (patrol_interfaces) StdoutLine: {'line': b'[ 87%] Built target patrol_interfaces__rosidl_generator_py\n'}
+[22.234253] (-) TimerEvent: {}
+[22.253773] (patrol_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[22.254645] (patrol_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[22.275607] (patrol_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target patrol_interfaces__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[22.332701] (patrol_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/patrol_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/patrol_interfaces/_patrol_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[22.333373] (patrol_interfaces) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/patrol_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/patrol_interfaces/_patrol_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[22.335047] (-) TimerEvent: {}
+[22.360085] (patrol_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/patrol_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/patrol_interfaces/_patrol_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[22.435537] (-) TimerEvent: {}
+[22.536810] (-) TimerEvent: {}
+[22.638875] (-) TimerEvent: {}
+[22.740089] (-) TimerEvent: {}
+[22.841604] (-) TimerEvent: {}
+[22.911371] (patrol_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[22.912104] (patrol_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[22.943086] (-) TimerEvent: {}
+[22.944012] (patrol_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[23.043494] (-) TimerEvent: {}
+[23.144641] (-) TimerEvent: {}
+[23.149271] (patrol_interfaces) StdoutLine: {'line': b'[100%] Built target patrol_interfaces__rosidl_typesupport_c__pyext\n'}
+[23.157554] (patrol_interfaces) StdoutLine: {'line': b'[100%] Built target patrol_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[23.203652] (patrol_interfaces) StdoutLine: {'line': b'[100%] Built target patrol_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[23.244987] (-) TimerEvent: {}
+[23.269363] (patrol_interfaces) CommandEnded: {'returncode': 0}
+[23.270740] (patrol_interfaces) JobProgress: {'identifier': 'patrol_interfaces', 'progress': 'install'}
+[23.323814] (patrol_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/sicko/Desktop/project06/build/patrol_interfaces'], 'cwd': '/home/sicko/Desktop/project06/build/patrol_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'sicko'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/sicko/Desktop/project06/install/patrol_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/sicko'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home'), ('TERM_PROGRAM_VERSION', '1.121.0'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1327'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/sicko/Desktop/project06/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'sicko'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sicko'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/sicko/anaconda3/condabin:/opt/ros/humble/bin:/home/sicko/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/sicko/.local/bin:/home/sicko/.local/bin'), ('SESSION_MANAGER', 'local/sicko-virtual-machine:@/tmp/.ICE-unix/1302,unix/sicko-virtual-machine:/tmp/.ICE-unix/1302'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/2afbe684_3eee_4084_a734_d1e566bae363'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.CKXQP3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-482e5c4997.sock'), ('GNOME_TERMINAL_SERVICE', ':1.114'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/sicko/Desktop/project06/install/demo_cpp_service:/home/sicko/Desktop/project06/install/patrol_interfaces:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sicko/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/sicko/Desktop/project06/build/patrol_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/sicko/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/sicko/Desktop/project06/install/demo_cpp_service:/home/sicko/Desktop/project06/install/patrol_interfaces:/opt/ros/humble')]), 'shell': False}
+[23.345223] (-) TimerEvent: {}
+[23.374032] (patrol_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[23.374587] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/ament_index/resource_index/rosidl_interfaces/patrol_interfaces\n'}
+[23.376149] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces\n'}
+[23.376515] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv\n'}
+[23.376764] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/patrol.h\n'}
+[23.377738] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/enemy.h\n'}
+[23.378133] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail\n'}
+[23.378359] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__functions.c\n'}
+[23.380280] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__struct.h\n'}
+[23.381003] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__struct.h\n'}
+[23.381426] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__functions.h\n'}
+[23.383262] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__functions.c\n'}
+[23.384118] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__type_support.h\n'}
+[23.384544] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__struct.h\n'}
+[23.386206] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__type_support.h\n'}
+[23.387201] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__type_support.h\n'}
+[23.387887] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__functions.h\n'}
+[23.388703] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__functions.c\n'}
+[23.389720] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__functions.h\n'}
+[23.390089] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/enemy_dead.h\n'}
+[23.390681] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg\n'}
+[23.392079] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[23.393083] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/library_path.sh\n'}
+[23.393680] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/library_path.dsv\n'}
+[23.393968] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_generator_c.so\n'}
+[23.394476] (patrol_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_generator_c.so" to ""\n'}
+[23.395360] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces\n'}
+[23.395616] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv\n'}
+[23.395861] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail\n'}
+[23.396159] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__rosidl_typesupport_fastrtps_c.h\n'}
+[23.396377] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__rosidl_typesupport_fastrtps_c.h\n'}
+[23.396817] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__rosidl_typesupport_fastrtps_c.h\n'}
+[23.397508] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg\n'}
+[23.397963] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[23.398210] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[23.399198] (patrol_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[23.399648] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces\n'}
+[23.401135] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv\n'}
+[23.401632] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/patrol.hpp\n'}
+[23.402201] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/enemy_dead.hpp\n'}
+[23.402499] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail\n'}
+[23.402844] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__builder.hpp\n'}
+[23.403154] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__type_support.hpp\n'}
+[23.403399] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__builder.hpp\n'}
+[23.406352] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__traits.hpp\n'}
+[23.406847] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__struct.hpp\n'}
+[23.410441] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__type_support.hpp\n'}
+[23.410987] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__struct.hpp\n'}
+[23.411266] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__builder.hpp\n'}
+[23.411863] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__struct.hpp\n'}
+[23.412368] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__traits.hpp\n'}
+[23.412635] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__type_support.hpp\n'}
+[23.412891] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__traits.hpp\n'}
+[23.413688] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/enemy.hpp\n'}
+[23.414080] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg\n'}
+[23.414354] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[23.414808] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces\n'}
+[23.415778] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv\n'}
+[23.416346] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail\n'}
+[23.416581] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[23.416815] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/dds_fastrtps\n'}
+[23.417845] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[23.419229] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[23.419667] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg\n'}
+[23.420242] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[23.420502] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[23.421190] (patrol_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[23.421782] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces\n'}
+[23.422561] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv\n'}
+[23.423086] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail\n'}
+[23.423383] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__type_support.c\n'}
+[23.423614] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__rosidl_typesupport_introspection_c.h\n'}
+[23.423833] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__rosidl_typesupport_introspection_c.h\n'}
+[23.424240] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__type_support.c\n'}
+[23.424602] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__type_support.c\n'}
+[23.425522] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__rosidl_typesupport_introspection_c.h\n'}
+[23.425949] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg\n'}
+[23.426201] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[23.426588] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[23.426850] (patrol_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[23.428031] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_c.so\n'}
+[23.428625] (patrol_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[23.429298] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces\n'}
+[23.430005] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv\n'}
+[23.430307] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail\n'}
+[23.430566] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__type_support.cpp\n'}
+[23.430785] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__rosidl_typesupport_introspection_cpp.hpp\n'}
+[23.431488] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__type_support.cpp\n'}
+[23.431724] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy_dead__rosidl_typesupport_introspection_cpp.hpp\n'}
+[23.432065] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/enemy__type_support.cpp\n'}
+[23.432442] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/include/patrol_interfaces/patrol_interfaces/srv/detail/patrol__rosidl_typesupport_introspection_cpp.hpp\n'}
+[23.432666] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[23.433772] (patrol_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[23.434707] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_cpp.so\n'}
+[23.436033] (patrol_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[23.437234] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/pythonpath.sh\n'}
+[23.438123] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/pythonpath.dsv\n'}
+[23.438842] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces-0.0.0-py3.10.egg-info\n'}
+[23.439250] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[23.439486] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[23.439712] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[23.440684] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[23.441860] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces\n'}
+[23.442862] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/_patrol_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[23.443409] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv\n'}
+[23.444465] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/_enemy.py\n'}
+[23.445052] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/_patrol_s.c\n'}
+[23.445545] (-) TimerEvent: {}
+[23.446948] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/_enemy_s.c\n'}
+[23.447487] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/_enemy_dead_s.c\n'}
+[23.448405] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/__init__.py\n'}
+[23.448650] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/_enemy_dead.py\n'}
+[23.449214] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/_patrol.py\n'}
+[23.449611] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[23.450233] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/libpatrol_interfaces__rosidl_generator_py.so\n'}
+[23.450483] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[23.450992] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[23.451838] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/_patrol_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[23.452853] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/__init__.py\n'}
+[23.454028] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/_patrol_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[23.546059] (-) TimerEvent: {}
+[23.647228] (-) TimerEvent: {}
+[23.654231] (patrol_interfaces) StdoutLine: {'line': b"Listing '/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces'...\n"}
+[23.654758] (patrol_interfaces) StdoutLine: {'line': b"Compiling '/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/__init__.py'...\n"}
+[23.655055] (patrol_interfaces) StdoutLine: {'line': b"Listing '/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv'...\n"}
+[23.656085] (patrol_interfaces) StdoutLine: {'line': b"Compiling '/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/__init__.py'...\n"}
+[23.657420] (patrol_interfaces) StdoutLine: {'line': b"Compiling '/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/_enemy.py'...\n"}
+[23.658336] (patrol_interfaces) StdoutLine: {'line': b"Compiling '/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/_enemy_dead.py'...\n"}
+[23.658878] (patrol_interfaces) StdoutLine: {'line': b"Compiling '/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/srv/_patrol.py'...\n"}
+[23.679751] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[23.680373] (patrol_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[23.680629] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[23.681421] (patrol_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[23.682054] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[23.683591] (patrol_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages/patrol_interfaces/patrol_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[23.684084] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_generator_py.so\n'}
+[23.686740] (patrol_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/patrol_interfaces/lib/libpatrol_interfaces__rosidl_generator_py.so" to ""\n'}
+[23.687588] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/ament_index/resource_index/rust_packages/patrol_interfaces\n'}
+[23.687835] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust\n'}
+[23.688137] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/Cargo.toml\n'}
+[23.689278] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/src\n'}
+[23.690069] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/src/lib.rs\n'}
+[23.690696] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/src/srv\n'}
+[23.691738] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/src/srv/rmw.rs\n'}
+[23.692260] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/src/srv.rs\n'}
+[23.692530] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/rust/build.rs\n'}
+[23.692994] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Patrol.idl\n'}
+[23.693760] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Enemy.idl\n'}
+[23.694249] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/EnemyDead.idl\n'}
+[23.694741] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Patrol.srv\n'}
+[23.695495] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Patrol_Request.msg\n'}
+[23.696302] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Patrol_Response.msg\n'}
+[23.696652] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Enemy.srv\n'}
+[23.696957] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Enemy_Request.msg\n'}
+[23.697239] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/Enemy_Response.msg\n'}
+[23.698031] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/EnemyDead.srv\n'}
+[23.698878] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/EnemyDead_Request.msg\n'}
+[23.699699] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/srv/EnemyDead_Response.msg\n'}
+[23.700161] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/ament_index/resource_index/package_run_dependencies/patrol_interfaces\n'}
+[23.700515] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/ament_index/resource_index/parent_prefix_path/patrol_interfaces\n'}
+[23.700757] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/ament_prefix_path.sh\n'}
+[23.701161] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/ament_prefix_path.dsv\n'}
+[23.702118] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/path.sh\n'}
+[23.702507] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/environment/path.dsv\n'}
+[23.702880] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/local_setup.bash\n'}
+[23.703162] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/local_setup.sh\n'}
+[23.703510] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/local_setup.zsh\n'}
+[23.703989] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/local_setup.dsv\n'}
+[23.704236] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/package.dsv\n'}
+[23.705216] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/ament_index/resource_index/packages/patrol_interfaces\n'}
+[23.705514] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_generator_cExport.cmake\n'}
+[23.705881] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[23.706202] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[23.706700] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[23.707017] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_generator_cppExport.cmake\n'}
+[23.708166] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[23.708665] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[23.708942] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[23.709198] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[23.710403] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[23.710990] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[23.711962] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[23.712533] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[23.713394] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[23.714275] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[23.715241] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_generator_pyExport.cmake\n'}
+[23.719649] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/export_patrol_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[23.720457] (patrol_interfaces) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[23.720965] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[23.721430] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[23.721882] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[23.722326] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[23.722723] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[23.723169] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[23.723688] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfacesConfig.cmake\n'}
+[23.724106] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake/patrol_interfacesConfig-version.cmake\n'}
+[23.724487] (patrol_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/package.xml\n'}
+[23.734089] (patrol_interfaces) CommandEnded: {'returncode': 0}
+[23.747504] (-) TimerEvent: {}
+[23.850261] (patrol_interfaces) JobEnded: {'identifier': 'patrol_interfaces', 'rc': 0}
+[23.856419] (-) TimerEvent: {}
+[23.857110] (demo_cpp_service) JobStarted: {'identifier': 'demo_cpp_service'}
+[23.917229] (demo_cpp_service) JobProgress: {'identifier': 'demo_cpp_service', 'progress': 'cmake'}
+[23.919184] (demo_cpp_service) JobProgress: {'identifier': 'demo_cpp_service', 'progress': 'build'}
+[23.927117] (demo_cpp_service) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/sicko/Desktop/project06/build/demo_cpp_service', '--', '-j8', '-l8'], 'cwd': '/home/sicko/Desktop/project06/build/demo_cpp_service', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'sicko'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/sicko/Desktop/project06/install/patrol_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/sicko'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home'), ('TERM_PROGRAM_VERSION', '1.121.0'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1327'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/sicko/Desktop/project06/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'sicko'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sicko'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/sicko/anaconda3/condabin:/opt/ros/humble/bin:/home/sicko/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/sicko/.local/bin:/home/sicko/.local/bin'), ('SESSION_MANAGER', 'local/sicko-virtual-machine:@/tmp/.ICE-unix/1302,unix/sicko-virtual-machine:/tmp/.ICE-unix/1302'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/2afbe684_3eee_4084_a734_d1e566bae363'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.CKXQP3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-482e5c4997.sock'), ('GNOME_TERMINAL_SERVICE', ':1.114'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/sicko/Desktop/project06/install/demo_cpp_service:/home/sicko/Desktop/project06/install/patrol_interfaces:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sicko/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/sicko/Desktop/project06/build/demo_cpp_service'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/sicko/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/sicko/Desktop/project06/install/patrol_interfaces:/home/sicko/Desktop/project06/install/demo_cpp_service:/opt/ros/humble')]), 'shell': False}
+[23.958256] (-) TimerEvent: {}
+[24.059499] (-) TimerEvent: {}
+[24.076614] (demo_cpp_service) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[24.159804] (-) TimerEvent: {}
+[24.261541] (-) TimerEvent: {}
+[24.363887] (-) TimerEvent: {}
+[24.465073] (-) TimerEvent: {}
+[24.566348] (-) TimerEvent: {}
+[24.663404] (demo_cpp_service) StdoutLine: {'line': b'-- Found patrol_interfaces: 0.0.0 (/home/sicko/Desktop/project06/install/patrol_interfaces/share/patrol_interfaces/cmake)\n'}
+[24.666824] (-) TimerEvent: {}
+[24.761533] (demo_cpp_service) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[24.767065] (-) TimerEvent: {}
+[24.772426] (demo_cpp_service) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[24.797351] (demo_cpp_service) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[24.841465] (demo_cpp_service) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[24.867502] (-) TimerEvent: {}
+[24.894599] (demo_cpp_service) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[24.967868] (-) TimerEvent: {}
+[25.069083] (-) TimerEvent: {}
+[25.170127] (-) TimerEvent: {}
+[25.228427] (demo_cpp_service) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[25.270509] (-) TimerEvent: {}
+[25.371694] (-) TimerEvent: {}
+[25.445849] (demo_cpp_service) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[25.461197] (demo_cpp_service) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[25.472112] (-) TimerEvent: {}
+[25.573153] (-) TimerEvent: {}
+[25.674825] (-) TimerEvent: {}
+[25.776753] (-) TimerEvent: {}
+[25.877897] (-) TimerEvent: {}
+[25.979160] (-) TimerEvent: {}
+[26.007513] (demo_cpp_service) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[26.079612] (-) TimerEvent: {}
+[26.181172] (-) TimerEvent: {}
+[26.282161] (-) TimerEvent: {}
+[26.303171] (demo_cpp_service) StdoutLine: {'line': b'-- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)\n'}
+[26.382471] (-) TimerEvent: {}
+[26.484273] (-) TimerEvent: {}
+[26.583537] (demo_cpp_service) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[26.584297] (-) TimerEvent: {}
+[26.686414] (-) TimerEvent: {}
+[26.787501] (-) TimerEvent: {}
+[26.888655] (-) TimerEvent: {}
+[26.916356] (demo_cpp_service) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[26.917089] (demo_cpp_service) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[26.917391] (demo_cpp_service) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[26.918134] (demo_cpp_service) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[26.919671] (demo_cpp_service) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[26.920894] (demo_cpp_service) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[26.924681] (demo_cpp_service) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[26.925266] (demo_cpp_service) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[26.927794] (demo_cpp_service) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[26.934303] (demo_cpp_service) StdoutLine: {'line': b'-- Configuring done\n'}
+[26.989173] (-) TimerEvent: {}
+[27.056363] (demo_cpp_service) StdoutLine: {'line': b'-- Generating done\n'}
+[27.086857] (demo_cpp_service) StdoutLine: {'line': b'-- Build files have been written to: /home/sicko/Desktop/project06/build/demo_cpp_service\n'}
+[27.090131] (-) TimerEvent: {}
+[27.192138] (-) TimerEvent: {}
+[27.239538] (demo_cpp_service) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target turtle_control\x1b[0m\n'}
+[27.245844] (demo_cpp_service) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target patrol_client\x1b[0m\n'}
+[27.258408] (demo_cpp_service) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target enemy_spawner\x1b[0m\n'}
+[27.292981] (-) TimerEvent: {}
+[27.341374] (demo_cpp_service) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o\x1b[0m\n'}
+[27.349218] (demo_cpp_service) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o\x1b[0m\n'}
+[27.354585] (demo_cpp_service) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/enemy_spawner.dir/src/enemy_spawner.cpp.o\x1b[0m\n'}
+[27.393194] (-) TimerEvent: {}
+[27.495691] (-) TimerEvent: {}
+[27.596684] (-) TimerEvent: {}
+[27.697768] (-) TimerEvent: {}
+[27.801392] (-) TimerEvent: {}
+[27.903473] (-) TimerEvent: {}
+[28.005500] (-) TimerEvent: {}
+[28.107995] (-) TimerEvent: {}
+[28.209135] (-) TimerEvent: {}
+[28.310217] (-) TimerEvent: {}
+[28.412317] (-) TimerEvent: {}
+[28.513259] (-) TimerEvent: {}
+[28.614121] (-) TimerEvent: {}
+[28.715062] (-) TimerEvent: {}
+[28.816454] (-) TimerEvent: {}
+[28.919463] (-) TimerEvent: {}
+[29.022272] (-) TimerEvent: {}
+[29.125357] (-) TimerEvent: {}
+[29.228131] (-) TimerEvent: {}
+[29.330071] (-) TimerEvent: {}
+[29.431760] (-) TimerEvent: {}
+[29.534303] (-) TimerEvent: {}
+[29.638383] (-) TimerEvent: {}
+[29.739576] (-) TimerEvent: {}
+[29.844105] (-) TimerEvent: {}
+[29.944836] (-) TimerEvent: {}
+[30.046124] (-) TimerEvent: {}
+[30.147143] (-) TimerEvent: {}
+[30.248150] (-) TimerEvent: {}
+[30.349090] (-) TimerEvent: {}
+[30.450691] (-) TimerEvent: {}
+[30.553077] (-) TimerEvent: {}
+[30.655220] (-) TimerEvent: {}
+[30.756138] (-) TimerEvent: {}
+[30.857682] (-) TimerEvent: {}
+[30.959483] (-) TimerEvent: {}
+[31.060374] (-) TimerEvent: {}
+[31.163125] (-) TimerEvent: {}
+[31.264080] (-) TimerEvent: {}
+[31.368463] (-) TimerEvent: {}
+[31.469426] (-) TimerEvent: {}
+[31.570736] (-) TimerEvent: {}
+[31.673081] (-) TimerEvent: {}
+[31.774351] (-) TimerEvent: {}
+[31.875385] (-) TimerEvent: {}
+[31.976992] (-) TimerEvent: {}
+[32.078835] (-) TimerEvent: {}
+[32.180503] (-) TimerEvent: {}
+[32.281598] (-) TimerEvent: {}
+[32.383428] (-) TimerEvent: {}
+[32.485561] (-) TimerEvent: {}
+[32.587871] (-) TimerEvent: {}
+[32.690215] (-) TimerEvent: {}
+[32.791634] (-) TimerEvent: {}
+[32.893131] (-) TimerEvent: {}
+[32.995105] (-) TimerEvent: {}
+[33.096082] (-) TimerEvent: {}
+[33.197721] (-) TimerEvent: {}
+[33.299612] (-) TimerEvent: {}
+[33.402096] (-) TimerEvent: {}
+[33.503622] (-) TimerEvent: {}
+[33.605840] (-) TimerEvent: {}
+[33.708452] (-) TimerEvent: {}
+[33.810158] (-) TimerEvent: {}
+[33.910963] (-) TimerEvent: {}
+[34.012850] (-) TimerEvent: {}
+[34.115125] (-) TimerEvent: {}
+[34.217055] (-) TimerEvent: {}
+[34.320377] (-) TimerEvent: {}
+[34.422214] (-) TimerEvent: {}
+[34.524439] (-) TimerEvent: {}
+[34.626537] (-) TimerEvent: {}
+[34.728739] (-) TimerEvent: {}
+[34.829737] (-) TimerEvent: {}
+[34.931124] (-) TimerEvent: {}
+[35.033122] (-) TimerEvent: {}
+[35.134672] (-) TimerEvent: {}
+[35.236676] (-) TimerEvent: {}
+[35.340522] (-) TimerEvent: {}
+[35.442186] (-) TimerEvent: {}
+[35.554509] (-) TimerEvent: {}
+[35.662144] (-) TimerEvent: {}
+[35.763434] (-) TimerEvent: {}
+[35.866267] (-) TimerEvent: {}
+[35.968142] (-) TimerEvent: {}
+[36.070371] (-) TimerEvent: {}
+[36.173639] (-) TimerEvent: {}
+[36.274579] (-) TimerEvent: {}
+[36.377707] (-) TimerEvent: {}
+[36.480810] (-) TimerEvent: {}
+[36.582169] (-) TimerEvent: {}
+[36.687414] (-) TimerEvent: {}
+[36.790469] (-) TimerEvent: {}
+[36.892244] (-) TimerEvent: {}
+[36.995234] (-) TimerEvent: {}
+[37.097448] (-) TimerEvent: {}
+[37.229224] (-) TimerEvent: {}
+[37.331102] (-) TimerEvent: {}
+[37.432269] (-) TimerEvent: {}
+[37.536419] (-) TimerEvent: {}
+[37.637725] (-) TimerEvent: {}
+[37.740102] (-) TimerEvent: {}
+[37.845604] (-) TimerEvent: {}
+[37.946793] (-) TimerEvent: {}
+[38.052097] (-) TimerEvent: {}
+[38.153643] (-) TimerEvent: {}
+[38.254848] (-) TimerEvent: {}
+[38.356473] (-) TimerEvent: {}
+[38.458090] (-) TimerEvent: {}
+[38.560054] (-) TimerEvent: {}
+[38.661129] (-) TimerEvent: {}
+[38.762784] (-) TimerEvent: {}
+[38.865079] (-) TimerEvent: {}
+[38.966838] (-) TimerEvent: {}
+[39.068090] (-) TimerEvent: {}
+[39.171161] (-) TimerEvent: {}
+[39.274576] (-) TimerEvent: {}
+[39.378104] (-) TimerEvent: {}
+[39.483095] (-) TimerEvent: {}
+[39.584749] (-) TimerEvent: {}
+[39.689399] (-) TimerEvent: {}
+[39.791164] (-) TimerEvent: {}
+[39.895051] (-) TimerEvent: {}
+[40.000104] (-) TimerEvent: {}
+[40.101097] (-) TimerEvent: {}
+[40.203587] (-) TimerEvent: {}
+[40.304886] (-) TimerEvent: {}
+[40.409327] (-) TimerEvent: {}
+[40.510322] (-) TimerEvent: {}
+[40.611434] (-) TimerEvent: {}
+[40.712890] (-) TimerEvent: {}
+[40.814047] (-) TimerEvent: {}
+[40.918706] (-) TimerEvent: {}
+[41.022474] (-) TimerEvent: {}
+[41.125106] (-) TimerEvent: {}
+[41.226113] (-) TimerEvent: {}
+[41.330354] (-) TimerEvent: {}
+[41.431323] (-) TimerEvent: {}
+[41.533201] (-) TimerEvent: {}
+[41.636816] (-) TimerEvent: {}
+[41.738000] (-) TimerEvent: {}
+[41.842553] (-) TimerEvent: {}
+[41.943722] (-) TimerEvent: {}
+[42.045152] (-) TimerEvent: {}
+[42.148334] (-) TimerEvent: {}
+[42.253072] (-) TimerEvent: {}
+[42.354460] (-) TimerEvent: {}
+[42.455775] (-) TimerEvent: {}
+[42.559310] (-) TimerEvent: {}
+[42.660414] (-) TimerEvent: {}
+[42.763266] (-) TimerEvent: {}
+[42.864093] (-) TimerEvent: {}
+[42.965322] (-) TimerEvent: {}
+[43.066476] (-) TimerEvent: {}
+[43.167721] (-) TimerEvent: {}
+[43.269060] (-) TimerEvent: {}
+[43.373115] (-) TimerEvent: {}
+[43.474309] (-) TimerEvent: {}
+[43.576182] (-) TimerEvent: {}
+[43.677242] (-) TimerEvent: {}
+[43.778874] (-) TimerEvent: {}
+[43.884449] (-) TimerEvent: {}
+[43.985396] (-) TimerEvent: {}
+[44.088105] (-) TimerEvent: {}
+[44.192122] (-) TimerEvent: {}
+[44.293499] (-) TimerEvent: {}
+[44.399316] (-) TimerEvent: {}
+[44.500856] (-) TimerEvent: {}
+[44.605228] (-) TimerEvent: {}
+[44.709489] (-) TimerEvent: {}
+[44.811056] (-) TimerEvent: {}
+[44.911807] (-) TimerEvent: {}
+[45.013320] (-) TimerEvent: {}
+[45.116393] (-) TimerEvent: {}
+[45.217843] (-) TimerEvent: {}
+[45.319269] (-) TimerEvent: {}
+[45.430456] (-) TimerEvent: {}
+[45.534374] (-) TimerEvent: {}
+[45.639384] (-) TimerEvent: {}
+[45.741859] (-) TimerEvent: {}
+[45.848285] (-) TimerEvent: {}
+[45.950405] (-) TimerEvent: {}
+[46.052773] (-) TimerEvent: {}
+[46.154194] (-) TimerEvent: {}
+[46.256335] (-) TimerEvent: {}
+[46.359296] (-) TimerEvent: {}
+[46.460214] (-) TimerEvent: {}
+[46.561771] (-) TimerEvent: {}
+[46.663767] (-) TimerEvent: {}
+[46.766341] (-) TimerEvent: {}
+[46.868778] (-) TimerEvent: {}
+[46.970600] (-) TimerEvent: {}
+[47.074126] (-) TimerEvent: {}
+[47.175388] (-) TimerEvent: {}
+[47.277171] (-) TimerEvent: {}
+[47.378320] (-) TimerEvent: {}
+[47.479537] (-) TimerEvent: {}
+[47.580738] (-) TimerEvent: {}
+[47.683251] (-) TimerEvent: {}
+[47.787442] (-) TimerEvent: {}
+[47.889034] (-) TimerEvent: {}
+[47.990460] (-) TimerEvent: {}
+[48.092280] (-) TimerEvent: {}
+[48.194091] (-) TimerEvent: {}
+[48.296151] (-) TimerEvent: {}
+[48.397588] (-) TimerEvent: {}
+[48.498861] (-) TimerEvent: {}
+[48.600204] (-) TimerEvent: {}
+[48.669405] (demo_cpp_service) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX executable patrol_client\x1b[0m\n'}
+[48.803290] (-) TimerEvent: {}
+[48.904891] (-) TimerEvent: {}
+[49.006151] (-) TimerEvent: {}
+[49.107552] (-) TimerEvent: {}
+[49.209474] (-) TimerEvent: {}
+[49.310812] (-) TimerEvent: {}
+[49.412225] (-) TimerEvent: {}
+[49.513488] (-) TimerEvent: {}
+[49.616486] (-) TimerEvent: {}
+[49.718767] (-) TimerEvent: {}
+[49.820764] (-) TimerEvent: {}
+[49.860443] (demo_cpp_service) StdoutLine: {'line': b'[ 66%] Built target patrol_client\n'}
+[49.921369] (-) TimerEvent: {}
+[50.022541] (-) TimerEvent: {}
+[50.123663] (-) TimerEvent: {}
+[50.224869] (-) TimerEvent: {}
+[50.326351] (-) TimerEvent: {}
+[50.427215] (-) TimerEvent: {}
+[50.469082] (demo_cpp_service) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable enemy_spawner\x1b[0m\n'}
+[50.527580] (-) TimerEvent: {}
+[50.628562] (-) TimerEvent: {}
+[50.734103] (-) TimerEvent: {}
+[50.835147] (-) TimerEvent: {}
+[50.937406] (-) TimerEvent: {}
+[51.038476] (-) TimerEvent: {}
+[51.140293] (-) TimerEvent: {}
+[51.241175] (-) TimerEvent: {}
+[51.342495] (-) TimerEvent: {}
+[51.444841] (-) TimerEvent: {}
+[51.547412] (-) TimerEvent: {}
+[51.627056] (demo_cpp_service) StdoutLine: {'line': b'[ 83%] Built target enemy_spawner\n'}
+[51.647778] (-) TimerEvent: {}
+[51.749227] (-) TimerEvent: {}
+[51.850296] (-) TimerEvent: {}
+[51.951624] (-) TimerEvent: {}
+[52.052889] (-) TimerEvent: {}
+[52.153965] (-) TimerEvent: {}
+[52.255611] (-) TimerEvent: {}
+[52.356589] (-) TimerEvent: {}
+[52.457826] (-) TimerEvent: {}
+[52.558962] (-) TimerEvent: {}
+[52.659588] (-) TimerEvent: {}
+[52.760662] (-) TimerEvent: {}
+[52.861670] (-) TimerEvent: {}
+[52.962608] (-) TimerEvent: {}
+[53.064043] (-) TimerEvent: {}
+[53.165287] (-) TimerEvent: {}
+[53.266207] (-) TimerEvent: {}
+[53.367062] (-) TimerEvent: {}
+[53.468080] (-) TimerEvent: {}
+[53.569056] (-) TimerEvent: {}
+[53.669847] (-) TimerEvent: {}
+[53.771147] (-) TimerEvent: {}
+[53.872161] (-) TimerEvent: {}
+[53.983789] (-) TimerEvent: {}
+[54.102135] (-) TimerEvent: {}
+[54.203111] (-) TimerEvent: {}
+[54.304835] (-) TimerEvent: {}
+[54.405761] (-) TimerEvent: {}
+[54.506790] (-) TimerEvent: {}
+[54.608503] (-) TimerEvent: {}
+[54.709450] (-) TimerEvent: {}
+[54.810767] (-) TimerEvent: {}
+[54.911813] (-) TimerEvent: {}
+[55.012746] (-) TimerEvent: {}
+[55.114129] (-) TimerEvent: {}
+[55.215125] (-) TimerEvent: {}
+[55.316758] (-) TimerEvent: {}
+[55.418316] (-) TimerEvent: {}
+[55.519588] (-) TimerEvent: {}
+[55.621259] (-) TimerEvent: {}
+[55.722464] (-) TimerEvent: {}
+[55.823654] (-) TimerEvent: {}
+[55.924753] (-) TimerEvent: {}
+[56.025685] (-) TimerEvent: {}
+[56.126812] (-) TimerEvent: {}
+[56.228232] (-) TimerEvent: {}
+[56.330331] (-) TimerEvent: {}
+[56.432781] (-) TimerEvent: {}
+[56.534222] (-) TimerEvent: {}
+[56.635237] (-) TimerEvent: {}
+[56.736234] (-) TimerEvent: {}
+[56.837249] (-) TimerEvent: {}
+[56.938109] (-) TimerEvent: {}
+[57.039144] (-) TimerEvent: {}
+[57.140260] (-) TimerEvent: {}
+[57.242506] (-) TimerEvent: {}
+[57.344797] (-) TimerEvent: {}
+[57.446225] (-) TimerEvent: {}
+[57.547194] (-) TimerEvent: {}
+[57.648356] (-) TimerEvent: {}
+[57.749742] (-) TimerEvent: {}
+[57.850985] (-) TimerEvent: {}
+[57.952077] (-) TimerEvent: {}
+[58.056144] (-) TimerEvent: {}
+[58.157481] (-) TimerEvent: {}
+[58.259210] (-) TimerEvent: {}
+[58.360778] (-) TimerEvent: {}
+[58.461992] (-) TimerEvent: {}
+[58.563146] (-) TimerEvent: {}
+[58.664208] (-) TimerEvent: {}
+[58.765285] (-) TimerEvent: {}
+[58.866486] (-) TimerEvent: {}
+[58.967627] (-) TimerEvent: {}
+[59.069215] (-) TimerEvent: {}
+[59.170334] (-) TimerEvent: {}
+[59.271607] (-) TimerEvent: {}
+[59.372783] (-) TimerEvent: {}
+[59.475496] (-) TimerEvent: {}
+[59.577111] (-) TimerEvent: {}
+[59.678676] (-) TimerEvent: {}
+[59.779873] (-) TimerEvent: {}
+[59.881094] (-) TimerEvent: {}
+[59.981724] (-) TimerEvent: {}
+[60.082517] (-) TimerEvent: {}
+[60.185223] (-) TimerEvent: {}
+[60.286576] (-) TimerEvent: {}
+[60.388486] (-) TimerEvent: {}
+[60.489603] (-) TimerEvent: {}
+[60.590636] (-) TimerEvent: {}
+[60.692290] (-) TimerEvent: {}
+[60.795093] (-) TimerEvent: {}
+[60.896542] (-) TimerEvent: {}
+[60.997619] (-) TimerEvent: {}
+[61.098893] (-) TimerEvent: {}
+[61.199796] (-) TimerEvent: {}
+[61.302175] (-) TimerEvent: {}
+[61.403062] (-) TimerEvent: {}
+[61.505244] (-) TimerEvent: {}
+[61.607447] (-) TimerEvent: {}
+[61.708816] (-) TimerEvent: {}
+[61.810553] (-) TimerEvent: {}
+[61.911571] (-) TimerEvent: {}
+[62.012594] (-) TimerEvent: {}
+[62.113567] (-) TimerEvent: {}
+[62.214403] (-) TimerEvent: {}
+[62.315657] (-) TimerEvent: {}
+[62.416651] (-) TimerEvent: {}
+[62.517709] (-) TimerEvent: {}
+[62.619012] (-) TimerEvent: {}
+[62.720082] (-) TimerEvent: {}
+[62.821509] (-) TimerEvent: {}
+[62.922597] (-) TimerEvent: {}
+[63.024041] (-) TimerEvent: {}
+[63.125309] (-) TimerEvent: {}
+[63.227511] (-) TimerEvent: {}
+[63.328534] (-) TimerEvent: {}
+[63.429408] (-) TimerEvent: {}
+[63.530258] (-) TimerEvent: {}
+[63.631180] (-) TimerEvent: {}
+[63.733247] (-) TimerEvent: {}
+[63.834680] (-) TimerEvent: {}
+[63.935777] (-) TimerEvent: {}
+[64.037348] (-) TimerEvent: {}
+[64.138686] (-) TimerEvent: {}
+[64.240333] (-) TimerEvent: {}
+[64.341897] (-) TimerEvent: {}
+[64.443467] (-) TimerEvent: {}
+[64.545209] (-) TimerEvent: {}
+[64.646830] (-) TimerEvent: {}
+[64.748293] (-) TimerEvent: {}
+[64.849275] (-) TimerEvent: {}
+[64.950589] (-) TimerEvent: {}
+[65.052236] (-) TimerEvent: {}
+[65.153156] (-) TimerEvent: {}
+[65.254139] (-) TimerEvent: {}
+[65.355142] (-) TimerEvent: {}
+[65.456135] (-) TimerEvent: {}
+[65.557067] (-) TimerEvent: {}
+[65.658245] (-) TimerEvent: {}
+[65.759616] (-) TimerEvent: {}
+[65.860662] (-) TimerEvent: {}
+[65.962152] (-) TimerEvent: {}
+[66.062994] (-) TimerEvent: {}
+[66.163607] (-) TimerEvent: {}
+[66.264421] (-) TimerEvent: {}
+[66.366206] (-) TimerEvent: {}
+[66.467379] (-) TimerEvent: {}
+[66.568106] (-) TimerEvent: {}
+[66.669164] (-) TimerEvent: {}
+[66.770371] (-) TimerEvent: {}
+[66.871643] (-) TimerEvent: {}
+[66.973095] (-) TimerEvent: {}
+[67.074207] (-) TimerEvent: {}
+[67.175184] (-) TimerEvent: {}
+[67.276828] (-) TimerEvent: {}
+[67.378271] (-) TimerEvent: {}
+[67.479535] (-) TimerEvent: {}
+[67.581133] (-) TimerEvent: {}
+[67.682268] (-) TimerEvent: {}
+[67.786178] (-) TimerEvent: {}
+[67.887500] (-) TimerEvent: {}
+[67.995151] (-) TimerEvent: {}
+[68.099122] (-) TimerEvent: {}
+[68.200017] (-) TimerEvent: {}
+[68.301212] (-) TimerEvent: {}
+[68.404162] (-) TimerEvent: {}
+[68.506489] (-) TimerEvent: {}
+[68.616087] (-) TimerEvent: {}
+[68.721071] (-) TimerEvent: {}
+[68.823327] (-) TimerEvent: {}
+[68.930202] (-) TimerEvent: {}
+[69.039763] (-) TimerEvent: {}
+[69.144096] (-) TimerEvent: {}
+[69.247230] (-) TimerEvent: {}
+[69.348471] (-) TimerEvent: {}
+[69.449865] (-) TimerEvent: {}
+[69.551514] (-) TimerEvent: {}
+[69.652652] (-) TimerEvent: {}
+[69.754519] (-) TimerEvent: {}
+[69.855705] (-) TimerEvent: {}
+[69.956813] (-) TimerEvent: {}
+[70.058452] (-) TimerEvent: {}
+[70.159674] (-) TimerEvent: {}
+[70.262552] (-) TimerEvent: {}
+[70.366516] (-) TimerEvent: {}
+[70.467819] (-) TimerEvent: {}
+[70.569658] (-) TimerEvent: {}
+[70.671219] (-) TimerEvent: {}
+[70.772828] (-) TimerEvent: {}
+[70.874449] (-) TimerEvent: {}
+[70.976098] (-) TimerEvent: {}
+[71.078025] (-) TimerEvent: {}
+[71.179100] (-) TimerEvent: {}
+[71.280403] (-) TimerEvent: {}
+[71.381760] (-) TimerEvent: {}
+[71.483074] (-) TimerEvent: {}
+[71.584799] (-) TimerEvent: {}
+[71.686186] (-) TimerEvent: {}
+[71.787401] (-) TimerEvent: {}
+[71.888833] (-) TimerEvent: {}
+[71.990732] (-) TimerEvent: {}
+[72.093840] (-) TimerEvent: {}
+[72.194828] (-) TimerEvent: {}
+[72.296633] (-) TimerEvent: {}
+[72.398181] (-) TimerEvent: {}
+[72.499531] (-) TimerEvent: {}
+[72.601046] (-) TimerEvent: {}
+[72.702367] (-) TimerEvent: {}
+[72.803808] (-) TimerEvent: {}
+[72.906574] (-) TimerEvent: {}
+[73.008049] (-) TimerEvent: {}
+[73.110120] (-) TimerEvent: {}
+[73.211127] (-) TimerEvent: {}
+[73.312097] (-) TimerEvent: {}
+[73.413078] (-) TimerEvent: {}
+[73.516065] (-) TimerEvent: {}
+[73.617238] (-) TimerEvent: {}
+[73.724519] (-) TimerEvent: {}
+[73.825767] (-) TimerEvent: {}
+[73.927577] (-) TimerEvent: {}
+[74.029218] (-) TimerEvent: {}
+[74.133044] (-) TimerEvent: {}
+[74.235707] (-) TimerEvent: {}
+[74.337957] (-) TimerEvent: {}
+[74.439101] (-) TimerEvent: {}
+[74.540808] (-) TimerEvent: {}
+[74.642358] (-) TimerEvent: {}
+[74.743741] (-) TimerEvent: {}
+[74.844398] (-) TimerEvent: {}
+[74.945477] (-) TimerEvent: {}
+[75.047175] (-) TimerEvent: {}
+[75.148188] (-) TimerEvent: {}
+[75.249202] (-) TimerEvent: {}
+[75.351031] (-) TimerEvent: {}
+[75.452075] (-) TimerEvent: {}
+[75.553306] (-) TimerEvent: {}
+[75.654226] (-) TimerEvent: {}
+[75.755403] (-) TimerEvent: {}
+[75.856549] (-) TimerEvent: {}
+[75.960361] (-) TimerEvent: {}
+[76.061846] (-) TimerEvent: {}
+[76.163445] (-) TimerEvent: {}
+[76.265484] (-) TimerEvent: {}
+[76.366874] (-) TimerEvent: {}
+[76.468076] (-) TimerEvent: {}
+[76.569887] (-) TimerEvent: {}
+[76.662344] (demo_cpp_service) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable turtle_control\x1b[0m\n'}
+[76.670382] (-) TimerEvent: {}
+[76.771427] (-) TimerEvent: {}
+[76.872536] (-) TimerEvent: {}
+[76.973349] (-) TimerEvent: {}
+[77.074377] (-) TimerEvent: {}
+[77.175535] (-) TimerEvent: {}
+[77.277015] (-) TimerEvent: {}
+[77.378118] (-) TimerEvent: {}
+[77.479222] (-) TimerEvent: {}
+[77.580104] (-) TimerEvent: {}
+[77.681361] (-) TimerEvent: {}
+[77.782496] (-) TimerEvent: {}
+[77.884151] (-) TimerEvent: {}
+[77.985171] (-) TimerEvent: {}
+[78.086859] (-) TimerEvent: {}
+[78.188403] (-) TimerEvent: {}
+[78.289353] (-) TimerEvent: {}
+[78.391509] (-) TimerEvent: {}
+[78.492362] (-) TimerEvent: {}
+[78.593705] (-) TimerEvent: {}
+[78.695157] (-) TimerEvent: {}
+[78.796777] (-) TimerEvent: {}
+[78.897575] (-) TimerEvent: {}
+[78.968265] (demo_cpp_service) StdoutLine: {'line': b'[100%] Built target turtle_control\n'}
+[78.997825] (-) TimerEvent: {}
+[79.098666] (-) TimerEvent: {}
+[79.206487] (-) TimerEvent: {}
+[79.341628] (-) TimerEvent: {}
+[79.436758] (demo_cpp_service) CommandEnded: {'returncode': 0}
+[79.810214] (-) TimerEvent: {}
+[79.810873] (demo_cpp_service) JobProgress: {'identifier': 'demo_cpp_service', 'progress': 'install'}
+[79.858717] (demo_cpp_service) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/sicko/Desktop/project06/build/demo_cpp_service'], 'cwd': '/home/sicko/Desktop/project06/build/demo_cpp_service', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'sicko'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/sicko/Desktop/project06/install/patrol_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/sicko'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home'), ('TERM_PROGRAM_VERSION', '1.121.0'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1327'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/sicko/Desktop/project06/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'sicko'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sicko'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/sicko/anaconda3/condabin:/opt/ros/humble/bin:/home/sicko/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/sicko/.local/bin:/home/sicko/.local/bin'), ('SESSION_MANAGER', 'local/sicko-virtual-machine:@/tmp/.ICE-unix/1302,unix/sicko-virtual-machine:/tmp/.ICE-unix/1302'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/2afbe684_3eee_4084_a734_d1e566bae363'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.CKXQP3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-482e5c4997.sock'), ('GNOME_TERMINAL_SERVICE', ':1.114'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/sicko/Desktop/project06/install/demo_cpp_service:/home/sicko/Desktop/project06/install/patrol_interfaces:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/sicko/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/sicko/Desktop/project06/build/demo_cpp_service'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/sicko/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/sicko/Desktop/project06/install/patrol_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/sicko/Desktop/project06/install/patrol_interfaces:/home/sicko/Desktop/project06/install/demo_cpp_service:/opt/ros/humble')]), 'shell': False}
+[79.916016] (-) TimerEvent: {}
+[80.023591] (-) TimerEvent: {}
+[80.025182] (demo_cpp_service) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[80.034876] (demo_cpp_service) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/demo_cpp_service/lib/demo_cpp_service/patrol_client\n'}
+[80.043012] (demo_cpp_service) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/demo_cpp_service/lib/demo_cpp_service/patrol_client" to ""\n'}
+[80.047745] (demo_cpp_service) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/demo_cpp_service/lib/demo_cpp_service/turtle_control\n'}
+[80.072697] (demo_cpp_service) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/demo_cpp_service/lib/demo_cpp_service/turtle_control" to ""\n'}
+[80.077085] (demo_cpp_service) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/demo_cpp_service/lib/demo_cpp_service/enemy_spawner\n'}
+[80.082257] (demo_cpp_service) StdoutLine: {'line': b'-- Set runtime path of "/home/sicko/Desktop/project06/install/demo_cpp_service/lib/demo_cpp_service/enemy_spawner" to ""\n'}
+[80.085131] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/launch\n'}
+[80.088359] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/launch/demo.launch.py\n'}
+[80.095393] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/ament_index/resource_index/package_run_dependencies/demo_cpp_service\n'}
+[80.096088] (demo_cpp_service) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/demo_cpp_service/share/ament_index/resource_index/parent_prefix_path/demo_cpp_service\n'}
+[80.100726] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.sh\n'}
+[80.101222] (demo_cpp_service) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.dsv\n'}
+[80.103131] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/environment/path.sh\n'}
+[80.103680] (demo_cpp_service) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/environment/path.dsv\n'}
+[80.105114] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/local_setup.bash\n'}
+[80.105967] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/local_setup.sh\n'}
+[80.107045] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/local_setup.zsh\n'}
+[80.107483] (demo_cpp_service) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/local_setup.dsv\n'}
+[80.108343] (demo_cpp_service) StdoutLine: {'line': b'-- Installing: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/package.dsv\n'}
+[80.112642] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/ament_index/resource_index/packages/demo_cpp_service\n'}
+[80.113848] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig.cmake\n'}
+[80.114892] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig-version.cmake\n'}
+[80.115180] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/package.xml\n'}
+[80.127120] (demo_cpp_service) CommandEnded: {'returncode': 0}
+[80.129662] (-) TimerEvent: {}
+[80.239342] (-) TimerEvent: {}
+[80.355763] (-) TimerEvent: {}
+[80.458772] (-) TimerEvent: {}
+[80.563382] (-) TimerEvent: {}
+[80.666447] (-) TimerEvent: {}
+[80.757023] (demo_cpp_service) JobEnded: {'identifier': 'demo_cpp_service', 'rc': 0}
+[80.806886] (-) TimerEvent: {}
+[80.819852] (-) EventReactorShutdown: {}

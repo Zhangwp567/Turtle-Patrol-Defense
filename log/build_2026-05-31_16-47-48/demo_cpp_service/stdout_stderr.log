@@ -1,0 +1,16 @@
+[35m[1mConsolidate compiler generated dependencies of target enemy_spawner[0m
+[35m[1mConsolidate compiler generated dependencies of target patrol_client[0m
+[35m[1mConsolidate compiler generated dependencies of target turtle_control[0m
+[ 33%] Built target patrol_client
+[ 50%] [32mBuilding CXX object CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/enemy_spawner.dir/src/enemy_spawner.cpp.o[0m
+[01m[K/home/sicko/Desktop/project06/src/demo_cpp_service/src/turtle_control.cpp:3:10:[m[K [01;31m[Kfatal error: [m[Kpatrol_interfaces/srv/enemy_dead.cpp: No such file or directory
+    3 | #include [01;31m[K"patrol_interfaces/srv/enemy_dead.cpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/turtle_control.dir/build.make:76: CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/turtle_control.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+[ 83%] [32m[1mLinking CXX executable enemy_spawner[0m
+[ 83%] Built target enemy_spawner
+gmake: *** [Makefile:146: all] Error 2

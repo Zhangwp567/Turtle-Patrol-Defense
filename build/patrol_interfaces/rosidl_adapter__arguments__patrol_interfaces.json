@@ -1,0 +1,8 @@
+{
+  "package_name": "patrol_interfaces",
+  "non_idl_tuples": [
+    "/home/sicko/Desktop/project06/src/patrol_interfaces:srv/Patrol.srv",
+    "/home/sicko/Desktop/project06/src/patrol_interfaces:srv/Enemy.srv",
+    "/home/sicko/Desktop/project06/src/patrol_interfaces:srv/EnemyDead.srv"
+  ]
+}

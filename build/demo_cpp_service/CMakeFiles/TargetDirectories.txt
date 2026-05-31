@@ -1,0 +1,12 @@
+/home/sicko/Desktop/project06/build/demo_cpp_service/CMakeFiles/uninstall.dir
+/home/sicko/Desktop/project06/build/demo_cpp_service/CMakeFiles/demo_cpp_service_uninstall.dir
+/home/sicko/Desktop/project06/build/demo_cpp_service/CMakeFiles/turtle_control.dir
+/home/sicko/Desktop/project06/build/demo_cpp_service/CMakeFiles/patrol_client.dir
+/home/sicko/Desktop/project06/build/demo_cpp_service/CMakeFiles/enemy_spawner.dir
+/home/sicko/Desktop/project06/build/demo_cpp_service/CMakeFiles/test.dir
+/home/sicko/Desktop/project06/build/demo_cpp_service/CMakeFiles/edit_cache.dir
+/home/sicko/Desktop/project06/build/demo_cpp_service/CMakeFiles/rebuild_cache.dir
+/home/sicko/Desktop/project06/build/demo_cpp_service/CMakeFiles/list_install_components.dir
+/home/sicko/Desktop/project06/build/demo_cpp_service/CMakeFiles/install.dir
+/home/sicko/Desktop/project06/build/demo_cpp_service/CMakeFiles/install/local.dir
+/home/sicko/Desktop/project06/build/demo_cpp_service/CMakeFiles/install/strip.dir

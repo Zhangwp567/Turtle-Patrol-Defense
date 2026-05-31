@@ -1,0 +1,33 @@
+[0.063s] Invoking command in '/home/sicko/Desktop/project06/build/demo_cpp_service': CMAKE_PREFIX_PATH=/home/sicko/Desktop/project06/install/patrol_interfaces:/home/sicko/Desktop/project06/install/demo_cpp_service:/opt/ros/humble /usr/bin/cmake --build /home/sicko/Desktop/project06/build/demo_cpp_service -- -j8 -l8
+[0.335s] [35m[1mConsolidate compiler generated dependencies of target enemy_spawner[0m
+[0.401s] [ 33%] Built target patrol_client
+[0.425s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o[0m
+[0.446s] [ 83%] Built target enemy_spawner
+[48.906s] [100%] [32m[1mLinking CXX executable turtle_control[0m
+[51.542s] [100%] Built target turtle_control
+[51.603s] Invoked command in '/home/sicko/Desktop/project06/build/demo_cpp_service' returned '0': CMAKE_PREFIX_PATH=/home/sicko/Desktop/project06/install/patrol_interfaces:/home/sicko/Desktop/project06/install/demo_cpp_service:/opt/ros/humble /usr/bin/cmake --build /home/sicko/Desktop/project06/build/demo_cpp_service -- -j8 -l8
+[51.607s] Invoking command in '/home/sicko/Desktop/project06/build/demo_cpp_service': CMAKE_PREFIX_PATH=/home/sicko/Desktop/project06/install/patrol_interfaces:/home/sicko/Desktop/project06/install/demo_cpp_service:/opt/ros/humble /usr/bin/cmake --install /home/sicko/Desktop/project06/build/demo_cpp_service
+[51.652s] -- Install configuration: ""
+[51.656s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/lib/demo_cpp_service/patrol_client
+[51.661s] -- Installing: /home/sicko/Desktop/project06/install/demo_cpp_service/lib/demo_cpp_service/turtle_control
+[51.692s] -- Set runtime path of "/home/sicko/Desktop/project06/install/demo_cpp_service/lib/demo_cpp_service/turtle_control" to ""
+[51.696s] -- Installing: /home/sicko/Desktop/project06/install/demo_cpp_service/lib/demo_cpp_service/enemy_spawner
+[51.718s] -- Set runtime path of "/home/sicko/Desktop/project06/install/demo_cpp_service/lib/demo_cpp_service/enemy_spawner" to ""
+[51.718s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/launch
+[51.719s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/launch/demo.launch.py
+[51.720s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/ament_index/resource_index/package_run_dependencies/demo_cpp_service
+[51.722s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/ament_index/resource_index/parent_prefix_path/demo_cpp_service
+[51.723s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.sh
+[51.723s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.dsv
+[51.724s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/environment/path.sh
+[51.724s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/environment/path.dsv
+[51.724s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/local_setup.bash
+[51.724s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/local_setup.sh
+[51.725s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/local_setup.zsh
+[51.725s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/local_setup.dsv
+[51.726s] -- Installing: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/package.dsv
+[51.727s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/ament_index/resource_index/packages/demo_cpp_service
+[51.728s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig.cmake
+[51.729s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig-version.cmake
+[51.730s] -- Up-to-date: /home/sicko/Desktop/project06/install/demo_cpp_service/share/demo_cpp_service/package.xml
+[51.738s] Invoked command in '/home/sicko/Desktop/project06/build/demo_cpp_service' returned '0': CMAKE_PREFIX_PATH=/home/sicko/Desktop/project06/install/patrol_interfaces:/home/sicko/Desktop/project06/install/demo_cpp_service:/opt/ros/humble /usr/bin/cmake --install /home/sicko/Desktop/project06/build/demo_cpp_service
